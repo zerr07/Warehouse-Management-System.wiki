@@ -35,7 +35,7 @@ Path: {Your_Domain}/api/product/images
 Example request body:
 <pre>
 {
-  "images":[
+  [
     ["new","base64 image"],["new","base64 image"]
   ]
 }
