@@ -30,11 +30,17 @@ Path: {Your_Domain}/api/product/images
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
+| id | String | A product id | Yes* |
+| tag | String | A product tag | Yes* |
 | images | Array | A list of product images. Each image list should contain string "new" as first element and base64 code as second. Base64 should be without MIME Content-type. | No |
+
+`* - one of these parameters should be passed`
 
 Example request body:
 <pre>
 {
+  "tag":"AZ001",
+  "id":1,
   "images":[
     ["new","base64 image"],["new","base64 image"]
   ]
