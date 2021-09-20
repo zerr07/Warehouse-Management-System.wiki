@@ -16,6 +16,8 @@ Welcome to the Warehouse-Management-System API wiki!
 
 [Shipments data](https://github.com/zerr07/Warehouse-Management-System/wiki/Shipments-data)
 
+[Product locations](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-locations)
+
 [Supplier quantity and price sync](https://github.com/zerr07/Warehouse-Management-System/wiki/Supplier-quantity-and-price-sync)
 
 [Product stock locations](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-stock-locations)
