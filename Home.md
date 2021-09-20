@@ -27,3 +27,5 @@ Welcome to the Warehouse-Management-System API wiki!
 [Product creation](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-creation)
 
 [Product images](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-images)
+
+[Product codes](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-codes)
