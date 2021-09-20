@@ -1,0 +1,56 @@
+#### Location types
+
+| Method | Allowed |
+| :----: | :-----: | 
+| GET | Yes |
+| POST | No |
+| PUT | No |
+| DELETE | No |
+
+**GET** - Outputs a list of location types and their ids.
+
+Path: {Your_Domain}/api/locations
+
+#### Product locations
+
+| Method | Allowed |
+| :----: | :-----: | 
+| GET | Yes |
+| POST | Yes |
+| PUT | Yes |
+| DELETE | Yes |
+
+**GET** - Outputs a list of location for a product.
+
+Path: {Your_Domain}/api/product/location
+
+| Key | Value type | Comment | Mandatory |
+| :--- | :--- | :--- | :--- |
+| id | Integer | A product id. | Yes |
+
+**Errors**
+
+| Code | Message |
+| :---: | :---- | 
+| 2700 | No product identifier set. |
+
+**POST** - Insert a location for a product.
+
+Path: {Your_Domain}/api/product/location
+
+| Key | Value type | Comment | Mandatory |
+| :--- | :--- | :--- | :--- |
+| id_product | Integer | A product id. | Yes |
+| type | Integer | A location type. | Yes |
+| name | Integer | A location name. | Yes |
+| quantity | Integer | A location quantity. | Yes |
+
+**Errors**
+
+| Code | Message |
+| :---: | :---- | 
+| 2800 | No product identifier set. |
+| 2801 | No location type set. |
+| 2802 | No location name set. |
+| 2803 | No location quantity set. |
+| 2804 | No product found. |
