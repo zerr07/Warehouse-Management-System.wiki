@@ -1,4 +1,4 @@
-**Shipment types**
+### **Shipment types**
 
 | ID | Value | Allowed in the API |
 | :----: | :----- | :----- | 
@@ -7,7 +7,7 @@
 | 3 | Others | No |
 | 4 | Pickup | Yes |
 
-**Shipment status types**
+### **Shipment status types**
 
 | ID | Value |
 | :----: | :----- | 
@@ -21,7 +21,7 @@
 | 8 | Pickup from store |
 | 9 | Ready for pickup |
 
-**Smartpost types**
+### **Smartpost types**
 
 | ID | Value |
 | :----: | :----- | 
@@ -38,7 +38,7 @@
 | PUT | No |
 | DELETE | Yes |
 
-<b>GET</b> - Returns a list of shipments and its comments
+#### <b>GET</b> - Returns a list of shipments and its comments
 Path : {Your_Domain}/api/shipments
 
 Returns:
@@ -127,7 +127,7 @@ Example response:
 }
 </pre>
 
-**POST** - Converts reservation into shipment
+#### **POST** - Converts reservation into shipment
 
 Path: {Your_Domain}/api/shipments
 
@@ -151,7 +151,7 @@ Example request body:
 | 800 | Reservation id not supplied. |
 | 801 | Reservation id not found. |
 
-**DELETE** - Cancels shipment
+#### **DELETE** - Cancels shipment
 
 Path: {Your_Domain}/api/shipments
 
