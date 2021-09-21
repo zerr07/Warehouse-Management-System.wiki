@@ -5,7 +5,7 @@
 | PUT | No |
 | DELETE | Yes |
 
-**GET** - Displays list of performed sales with all relevant data
+#### **GET** - Displays list of performed sales with all relevant data
 
 Path : {Your_Domain}/api/sale
 
@@ -72,7 +72,7 @@ Example response:
 | :---: | :---- | 
 | 400 | No sale with this id. |
 
-**POST** - Perform sale
+#### **POST** - Perform sale
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
@@ -117,7 +117,7 @@ Example request body:
 | 601 | No card key found. |
 
 
-**DELETE** - Cancels sale
+#### **DELETE** - Cancels sale
 
 Path: {Your_Domain}/api/sale
 
