@@ -1,4 +1,4 @@
-#### Location types
+## Location types
 
 | Method | Allowed |
 | :----: | :-----: | 
@@ -7,11 +7,11 @@
 | PUT | No |
 | DELETE | No |
 
-**GET** - Outputs a list of location types and their ids.
+#### **GET** - Outputs a list of location types and their ids.
 
 Path: {Your_Domain}/api/locations
 
-#### Product locations
+## Product locations
 
 | Method | Allowed |
 | :----: | :-----: | 
@@ -20,7 +20,7 @@ Path: {Your_Domain}/api/locations
 | PUT | Yes |
 | DELETE | Yes |
 
-**GET** - Outputs a list of location for a product.
+#### **GET** - Outputs a list of location for a product.
 
 Path: {Your_Domain}/api/product/location
 
@@ -34,7 +34,7 @@ Path: {Your_Domain}/api/product/location
 | :---: | :---- | 
 | 2700 | No product identifier set. |
 
-**POST** - Insert a location for a product.
+#### **POST** - Insert a location for a product.
 
 Path: {Your_Domain}/api/product/location
 
@@ -45,7 +45,7 @@ Path: {Your_Domain}/api/product/location
 | name | Integer | A location name. | Yes |
 | quantity | Integer | A location quantity. | Yes |
 
-**Errors**
+#### **Errors**
 
 | Code | Message |
 | :---: | :---- | 
@@ -56,7 +56,7 @@ Path: {Your_Domain}/api/product/location
 | 2804 | No product found. |
 | 2805 | Product not found using id: `some-id`. |
 
-**PUT** - Edit location.
+#### **PUT** - Edit location.
 
 Path: {Your_Domain}/api/product/location
 
@@ -73,7 +73,7 @@ Path: {Your_Domain}/api/product/location
 | 2901 | No location quantity set. |
 | 2902 | No location found. |
 
-**DELETE** - Delete location
+#### **DELETE** - Delete location
 
 Path: {Your_Domain}/api/product/location
 
