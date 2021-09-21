@@ -1,4 +1,4 @@
-#### Standard
+### # Standard
 
 | Method | Allowed |
 | :----: | :-----: | 
@@ -54,7 +54,7 @@ Example request body:
 | 3201 | No user with id:  `some-id`. |
 
 
-#### XML user
+## XML user
 
 | Method | Allowed |
 | :----: | :-----: | 
