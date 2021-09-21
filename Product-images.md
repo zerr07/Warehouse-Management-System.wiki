@@ -5,7 +5,7 @@
 | PUT | No |
 | DELETE | Yes |
 
-**GET** - Returns a list of images.
+#### **GET** - Returns a list of images.
 
 Path: {Your_Domain}/api/product/images
 
@@ -24,7 +24,7 @@ Path: {Your_Domain}/api/product/images
 | 2102 | Product not found using id: `some-id`. |
 
 
-**POST** - Adds images to a product.
+#### **POST** - Adds images to a product.
 
 Path: {Your_Domain}/api/product/images
 
@@ -53,7 +53,7 @@ Example request body:
 | 2201 | Product not found using tag: `some-tag`. |
 | 2202 | Product not found using id: `some-id`. |
 
-**DELETE** - Deletes an images.
+#### **DELETE** - Deletes an images.
 
 Path: {Your_Domain}/api/product/images
 
