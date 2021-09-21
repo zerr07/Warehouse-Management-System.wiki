@@ -5,7 +5,7 @@
 | PUT | Yes |
 | DELETE | Yes |
 
-<b>GET</b> - Returns a list of reservations and its comments
+#### <b>GET</b> - Returns a list of reservations and its comments
 Path : {Your_Domain}/api/reservations
 
 Returns:
@@ -76,7 +76,7 @@ Example response:
 }
 </pre>
 
-**POST** - Creates a reservation
+#### **POST** - Creates a reservation
 
 Path: {Your_Domain}/api/reservations
 
@@ -110,7 +110,7 @@ Example request body:
 }
 </pre>
 
-**PUT** - Edit reservation
+#### **PUT** - Edit reservation
 
 Path: {Your_Domain}/api/reservations
 
@@ -150,7 +150,7 @@ Example request body:
 | 202 | Unable to change comment, SQL error. |
 | 203 | No products found in the array. |
 
-**DELETE** - Cancels reservation
+#### **DELETE** - Cancels reservation
 
 Path: {Your_Domain}/api/reservations
 
