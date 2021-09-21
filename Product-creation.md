@@ -3,9 +3,9 @@
 | GET | No |
 | POST | Yes |
 | PUT | Yes |
-| DELETE | In development |
+| DELETE | No |
 
-**POST** - Creates a product
+#### **POST** - Creates a product
 
 Path: {Your_Domain}/api/product
 
@@ -99,7 +99,7 @@ Example request body:
 | 1904 | Name not supplied. |
 
 
-**PUT** - Edit product
+#### **PUT** - Edit product
 
 Path: {Your_Domain}/api/product
 
