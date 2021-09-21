@@ -6,7 +6,7 @@
 | DELETE | Yes |
 
 
-**GET** - Returns skus by a supplier name
+#### **GET** - Returns skus by a supplier name
 
 Path: {Your_Domain}/api/SyncSupplier
 
@@ -18,7 +18,7 @@ Path: {Your_Domain}/api/SyncSupplier
 | :---: | :---- | 
 | 1300 | Supplier name either empty or not supplied. |
 
-**PUT** - Updates quantity and price of product by supplier SKU
+#### **PUT** - Updates quantity and price of product by supplier SKU
 
 Path: {Your_Domain}/api/SyncSupplier
 
@@ -59,7 +59,7 @@ Example request body:
 | 1206 | No url supplied hence supplier data cannot be inserted. |
 | 1207 | No product found by SKU, by barcode and name. |
 
-**DELETE** - Deletes the suppliers warehouse
+#### **DELETE** - Deletes the suppliers warehouse
 
 Path: {Your_Domain}/api/SyncSupplier
 
