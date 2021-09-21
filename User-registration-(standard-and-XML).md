@@ -7,11 +7,11 @@
 | PUT | No |
 | DELETE | Yes |
 
-**GET** - Returns a list of users and their ids.
+#### **GET** - Returns a list of users and their ids.
 
 Path: {Your_Domain}/api/user
 
-**POST** - Creates a user.
+#### **POST** - Creates a user.
 
 Path: {Your_Domain}/api/user
 
@@ -33,7 +33,7 @@ Example request body:
 | 3100 | No username supplied. |
 | 3101 | No password supplied. |
 
-**DELETE** - Deletes a user.
+#### **DELETE** - Deletes a user.
 
 Path: {Your_Domain}/api/user
 
@@ -63,11 +63,11 @@ Example request body:
 | PUT | No |
 | DELETE | Yes |
 
-**GET** - Returns a list of xml users and their ids.
+#### **GET** - Returns a list of xml users and their ids.
 
 Path: {Your_Domain}/api/user/xml
 
-**POST** - Creates a xml user.
+#### **POST** - Creates a xml user.
 
 Path: {Your_Domain}/api/user/xml
 
@@ -89,7 +89,7 @@ Example request body:
 | 3300 | No username supplied. |
 | 3301 | No password supplied. |
 
-**DELETE** - Deletes a xml user.
+#### **DELETE** - Deletes a xml user.
 
 Path: {Your_Domain}/api/user/xml
 
