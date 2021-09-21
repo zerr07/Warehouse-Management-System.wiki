@@ -54,3 +54,36 @@ Path: {Your_Domain}/api/product/location
 | 2802 | No location name set. |
 | 2803 | No location quantity set. |
 | 2804 | No product found. |
+| 2805 | Product not found using id: `some-id`. |
+
+**PUT** - Edit location.
+
+Path: {Your_Domain}/api/product/location
+
+| Key | Value type | Comment | Mandatory |
+| :--- | :--- | :--- | :--- |
+| id_location | Integer | A location id. | Yes |
+| quantity | Integer | A location quantity. | Yes |
+
+**Errors**
+
+| Code | Message |
+| :---: | :---- | 
+| 2900 | No location identifier set. |
+| 2901 | No location quantity set. |
+| 2902 | No location found. |
+
+**DELETE** - Delete location
+
+Path: {Your_Domain}/api/product/location
+
+| Key | Value type | Comment | Mandatory |
+| :--- | :--- | :--- | :--- |
+| id_location | Integer | A location id. | Yes |
+
+**Errors**
+
+| Code | Message |
+| :---: | :---- | 
+| 3000 | No location identifier set. |
+| 3001 | No location found. |
