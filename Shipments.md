@@ -1,4 +1,4 @@
-### **Shipment types**
+#### **Shipment types**
 
 | ID | Value | Allowed in the API |
 | :----: | :----- | :----- | 
@@ -7,7 +7,7 @@
 | 3 | Others | No |
 | 4 | Pickup | Yes |
 
-### **Shipment status types**
+#### **Shipment status types**
 
 | ID | Value |
 | :----: | :----- | 
@@ -21,7 +21,7 @@
 | 8 | Pickup from store |
 | 9 | Ready for pickup |
 
-### **Smartpost types**
+#### **Smartpost types**
 
 | ID | Value |
 | :----: | :----- | 
