@@ -6,7 +6,7 @@
 | DELETE | No |
 
 
-**GET** - Returns product translations for all available languages.
+#### **GET** - Returns product translations for all available languages.
 
 Path: {Your_Domain}/api/product/translations
 
@@ -22,7 +22,7 @@ Path: {Your_Domain}/api/product/translations
 | 1600 | No product identifier. |
 | 1601 | No product found. |
 
-**PUT** - Updates product translations
+#### **PUT** - Updates product translations
 
 Path: {Your_Domain}/api/product/translations
 
