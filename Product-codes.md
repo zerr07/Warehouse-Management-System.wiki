@@ -5,7 +5,7 @@
 | PUT | No |
 | DELETE | Yes |
 
-**GET** - Returns a list of codes.
+#### **GET** - Returns a list of codes.
 
 Path: {Your_Domain}/api/product/codes
 
@@ -24,7 +24,7 @@ Path: {Your_Domain}/api/product/codes
 | 2402 | Product not found using id: `some-id`. |
 
 
-**POST** - Add codes to a product.
+#### **POST** - Add codes to a product.
 
 Path: {Your_Domain}/api/product/codes
 
@@ -45,7 +45,7 @@ Example request body:
 | 2501 | Product not found using tag: `some-tag`. |
 | 2502 | Product not found using id: `some-id`. |
 
-**DELETE** - Deletes a code.
+#### **DELETE** - Deletes a code.
 
 Path: {Your_Domain}/api/product/codes
 
