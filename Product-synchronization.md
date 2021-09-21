@@ -1,4 +1,4 @@
-**PUT** - Synchronizes product with prestashop
+#### **PUT** - Synchronizes product with prestashop
 
 Path: {Your_Domain}/api/product/sync
 
