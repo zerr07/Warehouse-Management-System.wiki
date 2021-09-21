@@ -6,7 +6,7 @@
 | DELETE | No |
 
 
-**GET** - Returns locations and quantity of items in it for a product.
+#### **GET** - Returns locations and quantity of items in it for a product.
 
 Path: {Your_Domain}/api/product/locations
 
