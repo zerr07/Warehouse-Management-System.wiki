@@ -5,7 +5,7 @@
 | PUT | No |
 | DELETE | No |
 
-**POST** - Confirms a reservation
+#### **POST** - Confirms a reservation
 
 Path: {Your_Domain}/api/reservations/confirm
 
