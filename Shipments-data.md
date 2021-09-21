@@ -5,7 +5,7 @@
 | PUT | No |
 | DELETE | No |
 
-<b>GET</b> - Returns shipment and payment data
+#### <b>GET</b> - Returns shipment and payment data
 Path : {Your_Domain}/api/shipments/data
 
 You need to supply "id" which value represents shipment ID.
@@ -49,7 +49,7 @@ Example response for Smartpost type:
 | :---: | :---- | 
 | 1000 | No shipment id supplied. |
 
-**POST** - Inserts payment and shipment data
+#### **POST** - Inserts payment and shipment data
 
 Path: {Your_Domain}/api/shipments/data
 
