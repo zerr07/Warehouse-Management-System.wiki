@@ -5,7 +5,7 @@
 | PUT | Yes |
 | DELETE | No |
 
-**PUT** - Merges reservations
+#### **PUT** - Merges reservations
 
 Path: {Your_Domain}/api/reservations/merge
 
