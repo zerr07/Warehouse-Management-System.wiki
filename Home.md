@@ -33,3 +33,7 @@ Welcome to the Warehouse-Management-System API wiki!
 [Product codes](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-codes)
 
 [User registration (standard and XML)](https://github.com/zerr07/Warehouse-Management-System/wiki/User-registration-(standard-and-XML))
+
+[Products](https://github.com/zerr07/Warehouse-Management-System/wiki/Products)
+
+
