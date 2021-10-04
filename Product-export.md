@@ -23,17 +23,15 @@ Path: {Your_Domain}/api/product/export
 Example request body:
 <pre>
 {
-	"id": "5841",
-"id": "5841",
-"id": "5841",
-"id": "5841",
-"id": "5841",
+	"id_product": "5841",
+        "id_platform": "2",
+        "url": "http://randomplatform.blablabla/product",
+        "price": 55.32,
+        "custom": 0,
+        "export": 1,
 }
 </pre>
 
 **Errors**
 
-| Code | Message |
-| :---: | :---- | 
-| 800 | Reservation id not supplied. |
-| 801 | Reservation id not found. |
+To do
