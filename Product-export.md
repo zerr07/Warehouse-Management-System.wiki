@@ -34,4 +34,11 @@ Example request body:
 
 **Errors**
 
-To do
+| Code | Message |
+| :---: | :---- | 
+| 3500 | No product id supplied. |
+| 3501 | No platform id supplied. |
+| 3502 | No url supplied. |
+| 3503 | No price supplied. |
+| 3504 | No custom toggle supplied. |
+| 3505 | No export toggle supplied. |
