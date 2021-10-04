@@ -1,5 +1,3 @@
-#### **Platforms**
-
 | Method | Allowed |
 | :----: | :-----: | 
 | GET | Yes |
