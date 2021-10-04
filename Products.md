@@ -14,3 +14,14 @@ Path: {Your_Domain}/api/product
 | code | String | A product code | Yes |
 
 Example: {Your_Domain}/api/product?code=07431216555
+
+#### **GET** - Returns products
+
+Path: {Your_Domain}/api/products
+
+| Key | Value type | Comment | Mandatory |
+| :--- | :--- | :--- | :--- |
+| qty | boolean | `true` for only positive quantities | No |
+| platform | Integer | Platform id to filter out products which are exported to that platform  | No |
+
+Example: {Your_Domain}/api/products?qty=true&platform=5
