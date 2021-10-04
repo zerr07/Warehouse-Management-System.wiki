@@ -36,4 +36,7 @@ Welcome to the Warehouse-Management-System API wiki!
 
 [Products](https://github.com/zerr07/Warehouse-Management-System/wiki/Products)
 
+[Platforms](https://github.com/zerr07/Warehouse-Management-System/wiki/Platforms)
+
+[Product export](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-export)
 
