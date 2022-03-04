@@ -30,7 +30,11 @@ Path: {Your_Domain}/api/product/codes
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
+| tag | String | Product tag. | Yes* |
+| id | int | Product id. | Yes* |
 | codes | Array | A list of product codes. | No |
+
+`* - one of these parameters should be passed`
 
 Example request body:
 <pre>
