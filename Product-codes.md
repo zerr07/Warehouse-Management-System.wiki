@@ -39,6 +39,7 @@ Path: {Your_Domain}/api/product/codes
 Example request body:
 <pre>
 {
+  "id":23,
   "codes":["4719855241358"]
 }
 </pre>
