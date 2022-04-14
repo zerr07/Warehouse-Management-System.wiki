@@ -26,7 +26,8 @@ Path: {Your_Domain}/api/product/location
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
-| id | Integer | A product id. | Yes |
+| id | Integer | A product id. | Yes* |
+| tag | String | A product tag. | Yes* |
 
 **Errors**
 
