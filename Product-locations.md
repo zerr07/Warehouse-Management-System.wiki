@@ -28,6 +28,7 @@ Path: {Your_Domain}/api/product/location
 | :--- | :--- | :--- | :--- |
 | id | Integer | A product id. | Yes* |
 | tag | String | A product tag. | Yes* |
+| SKU | String | A product supplier SKU. | Yes* |
 
 **Errors**
 
