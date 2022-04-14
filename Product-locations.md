@@ -30,6 +30,8 @@ Path: {Your_Domain}/api/product/location
 | tag | String | A product tag. | Yes* |
 | SKU | String | A product supplier SKU. | Yes* |
 
+`* - one of these parameters should be passed`
+
 **Errors**
 
 | Code | Message |
