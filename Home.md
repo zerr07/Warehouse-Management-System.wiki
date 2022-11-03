@@ -40,3 +40,4 @@ Welcome to the Warehouse-Management-System API wiki!
 
 [Product export](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-export)
 
+[Product suppliers](https://github.com/zerr07/Warehouse-Management-System/wiki/Product-suppliers)
