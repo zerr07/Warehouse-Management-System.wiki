@@ -51,7 +51,7 @@ Path: {Your_Domain}/api/product/location
 
 <pre>
 {
-    "id_product ": "12312",
+    "id_product ": 12312,
     "type ": 2,
     "name ": "SomeLocationName",
     "quantity ": 222
@@ -77,6 +77,13 @@ Path: {Your_Domain}/api/product/location
 | :--- | :--- | :--- | :--- |
 | id_location | Integer | A location id. | Yes |
 | quantity | Integer | A location quantity. | Yes |
+
+<pre>
+{
+    "id_location": 2131,
+    "quantity ": 3123
+}
+</pre>
 
 **Errors**
 
