@@ -9,7 +9,7 @@
 
 #### **GET** - Outputs a list of location types and their ids.
 
-Path: {Your_Domain}/api/locations
+Path: {Your_Domain}/api/location
 
 ## Product locations
 
