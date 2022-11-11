@@ -40,7 +40,7 @@ Path: {Your_Domain}/api/product/location
 
 #### **POST** - Insert a location for a product.
 
-Path: {Your_Domain}/api/product/locations
+Path: {Your_Domain}/api/product/location
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ Path: {Your_Domain}/api/product/locations
 
 #### **PUT** - Edit location.
 
-Path: {Your_Domain}/api/product/locations
+Path: {Your_Domain}/api/product/location
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ Path: {Your_Domain}/api/product/locations
 
 #### **DELETE** - Delete location
 
-Path: {Your_Domain}/api/product/locations
+Path: {Your_Domain}/api/product/location
 
 | Key | Value type | Comment | Mandatory |
 | :--- | :--- | :--- | :--- |
