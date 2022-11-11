@@ -46,8 +46,17 @@ Path: {Your_Domain}/api/product/location
 | :--- | :--- | :--- | :--- |
 | id_product | Integer | A product id. | Yes |
 | type | Integer | A location type. | Yes |
-| name | Integer | A location name. | Yes |
+| name | String | A location name. | Yes |
 | quantity | Integer | A location quantity. | Yes |
+
+<pre>
+{
+    "id_product ": "12312",
+    "type ": 2,
+    "name ": "SomeLocationName",
+    "quantity ": 222
+}
+</pre>
 
 #### **Errors**
 
