@@ -51,10 +51,10 @@ Path: {Your_Domain}/api/product/location
 
 <pre>
 {
-    "id_product ": 12312,
-    "type ": 2,
-    "name ": "SomeLocationName",
-    "quantity ": 222
+    "id_product": 12312,
+    "type": 2,
+    "name": "SomeLocationName",
+    "quantity": 222
 }
 </pre>
 
